@@ -3,8 +3,8 @@
 </p>
 
 <h1 align="center">Met</h1>
-<p align="center"><b>Meet 40 people. Follow up with all 40.</b><br>
-Met makes sure the people you meet at conferences turn into follow-ups. Capture a contact in seconds, set the next step in two taps, and a quick evening debrief catches anyone you missed. Free, private, Android.</p>
+<p align="center"><b>Every hand you shake, remembered.</b><br>
+A free, private Android app for people who network at events: scan the business card, note what mattered, and follow up.</p>
 
 <p align="center">
   <a href="https://github.com/rishusugandhi/met-app/releases/latest/download/Met.apk"><b>⬇ Download Met.apk for Android</b></a>
