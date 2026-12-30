@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Met: every hand you shake, remembered</title>
-<meta name="description" content="Met is a free, private Android app for event networking. Scan business cards in the camera, note what mattered, set the next step in two taps and export to Excel. No account, no cloud.">
+<title>Met: turn every conference into follow-ups</title>
+<meta name="description" content="Met makes sure the people you meet at conferences turn into follow-ups. Capture a contact in seconds, set the next step in two taps, and a quick evening debrief catches anyone you missed. Free for Android. No account, no cloud.">
 <meta name="theme-color" content="#0B0D0C">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Met: every hand you shake, remembered">
-<meta property="og:description" content="Scan the card, note what mattered, follow up. Free for Android. No account, no cloud.">
+<meta property="og:title" content="Met: turn every conference into follow-ups">
+<meta property="og:description" content="Meet 40 people. Follow up with all 40. Free for Android. No account, no cloud.">
 <meta property="og:image" content="https://rishusugandhi.github.io/met-app/assets/og.png">
 <meta property="og:url" content="https://rishusugandhi.github.io/met-app/">
 <meta name="twitter:card" content="summary_large_image">
@@ -64,10 +64,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:13px;border-radius:11px}
 .hero{position:relative;overflow:hidden;padding:56px 0 80px}
 .hero .glow{right:-200px;top:-120px}
 .hero-grid{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
-.hero h1{font-size:clamp(54px,9.2vw,124px);margin:22px 0 22px}
-.hero h1 .u{position:relative;white-space:nowrap}
-.hero h1 .u::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.1em;background:var(--lime);transform-origin:left;transform:scaleX(0);animation:draw 1s .9s cubic-bezier(.2,.8,.2,1) forwards;opacity:.9}
-@keyframes draw{to{transform:scaleX(1)}}
+.hero h1{font-size:clamp(50px,8.2vw,112px);margin:22px 0 22px}
+.hero h1 .u{background:linear-gradient(var(--lime),var(--lime)) left 96%/0% .085em no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding-bottom:.04em;animation:drawbg 1s .9s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes drawbg{to{background-size:100% .085em}}
 .lede{font-size:clamp(18px,2vw,21px);color:#C9D1CC;max-width:520px;margin:0 0 30px}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
 .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted)}
@@ -279,7 +278,7 @@ footer a:hover{color:var(--text)}
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   .reveal{opacity:1;transform:none}
-  .hero h1 .u::after{transform:scaleX(1)}
+  .hero h1 .u{background-size:100% .085em}
   .marquee .track{transform:none}
 }
 </style>
@@ -290,7 +289,7 @@ footer a:hover{color:var(--text)}
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Met home"><span class="logo">M</span>Met</a>
     <div class="navlinks">
-      <a href="#try">Try it</a><a href="#how">How it works</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+      <a href="#how">How it works</a><a href="#try">Try it</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
     </div>
     <a class="btn btn-lime dl" href="https://github.com/rishusugandhi/met-app/releases/latest/download/Met.apk">Download</a>
   </div>
@@ -303,8 +302,8 @@ footer a:hover{color:var(--text)}
   <div class="wrap hero-grid">
     <div>
       <span class="eyebrow"><i></i>New · Met 2.1 for Android</span>
-      <h1 class="display">Every hand you shake, <span class="lime u">remembered.</span></h1>
-      <p class="lede">Scan the business card, note what mattered, set the next step. Built for the minute between conversations at conferences and events.</p>
+      <h1 class="display">Meet 40 people. <span class="lime u">Follow up with all 40.</span></h1>
+      <p class="lede">Met makes sure the people you meet at conferences turn into follow-ups. Capture a contact in seconds, set the next step in two taps, and a quick evening debrief catches anyone you missed.</p>
       <div class="cta-row">
         <a class="btn btn-lime dl" href="https://github.com/rishusugandhi/met-app/releases/latest/download/Met.apk">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.87 3.23a11.4 11.4 0 0 0-9.82 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>
@@ -325,11 +324,11 @@ footer a:hover{color:var(--text)}
     <div class="phone-stage">
       <div class="phone">
         <div class="screen">
-          <video src="assets/demo.mp4" poster="assets/demo-poster.jpg" autoplay muted loop playsinline aria-label="Met app demo: scanning a card, checking the details, setting a next step and seeing follow-ups"></video>
+          <video src="assets/demo.mp4" poster="assets/demo-poster.jpg" autoplay muted loop playsinline aria-label="Met app demo: today's event with people still needing a next step, the evening debrief, follow-ups, and capturing a card"></video>
         </div>
       </div>
       <div class="chips">
-        <div class="float f1"><span class="dot">6</span><div>fields read<small>from one card</small></div></div>
+        <div class="float f1"><span class="dot">2</span><div>still need a next step<small>debrief tonight</small></div></div>
         <div class="float f2"><span class="dot">→</span><div>Next: Send deck<small>due Monday</small></div></div>
         <div class="float f3"><span class="dot">✓</span><div>On your phone<small>no cloud, no account</small></div></div>
       </div>
@@ -339,8 +338,8 @@ footer a:hover{color:var(--text)}
 
 <div class="marquee" aria-hidden="true">
   <div class="track">
-    <span>Scan the card</span><span class="on">✦</span><span>Note what mattered</span><span class="on">✦</span><span>Set the next step</span><span class="on">✦</span><span>Never miss a follow-up</span><span class="on">✦</span><span>Export to Excel</span><span class="on">✦</span>
-    <span>Scan the card</span><span class="on">✦</span><span>Note what mattered</span><span class="on">✦</span><span>Set the next step</span><span class="on">✦</span><span>Never miss a follow-up</span><span class="on">✦</span><span>Export to Excel</span><span class="on">✦</span>
+    <span>Meet people</span><span class="on">✦</span><span>Set the next step</span><span class="on">✦</span><span>Debrief tonight</span><span class="on">✦</span><span>Follow up</span><span class="on">✦</span><span>Never lose a lead</span><span class="on">✦</span>
+    <span>Meet people</span><span class="on">✦</span><span>Set the next step</span><span class="on">✦</span><span>Debrief tonight</span><span class="on">✦</span><span>Follow up</span><span class="on">✦</span><span>Never lose a lead</span><span class="on">✦</span>
   </div>
 </div>
 
@@ -349,16 +348,46 @@ footer a:hover{color:var(--text)}
   <div class="wrap">
     <p class="kicker">Sound familiar?</p>
     <h2 class="display big"><s>40 cards.</s><br><span class="lime">4 follow-ups.</span></h2>
-    <p class="sub">Every conference ends the same way: a stack of business cards, a fuzzy memory of who wanted what, and the people who mattered slipping away. Met catches them in the minute after you shake hands.</p>
+    <p class="sub">Every conference ends the same way: a stack of cards, a fuzzy memory of who wanted what, and follow-ups that never happen. Getting the contact was never the hard part. Following up is. That is what Met is built for.</p>
+  </div>
+</section>
+
+
+<!-- ============ HOW IT WORKS (sticky scroll story) ============ -->
+<section class="pad" id="how">
+  <div class="wrap">
+    <p class="kicker">How it works</p>
+    <h2 class="display h2 reveal">From handshake to follow-up, <span class="lime">before you leave the venue.</span></h2>
+    <div class="story-grid">
+      <div class="steps">
+        <div class="step" data-shot="0"><span class="n">01 / MEET</span><h3 class="display">Capture in seconds.</h3><p>Point at their card or type a name. Met reads the card on your phone and files them under the event you're at.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/scan.webp" alt="Met capturing a business card" loading="lazy"></div></div></div></div>
+        <div class="step" data-shot="1"><span class="n">02 / NEXT STEP</span><h3 class="display">Two taps. Back to the room.</h3><p>Tag what it was about, pick a next step like “Send deck”, choose when, and add a note or dictate one.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/sheet.webp" alt="Choosing a topic, next step and due date after saving a contact" loading="lazy"></div></div></div></div>
+        <div class="step" data-shot="2"><span class="n">03 / DEBRIEF</span><h3 class="display">Every evening, done in minutes.</h3><p>Met lists everyone you met today who still has no next step. Give each one a step, or mark it “no follow-up”.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/debrief.webp" alt="Evening debrief listing people without a next step" loading="lazy"></div></div></div></div>
+        <div class="step" data-shot="3"><span class="n">04 / FOLLOW UP</span><h3 class="display">Nothing slips.</h3><p>Every follow-up, sorted into overdue, this week and later. Tick them off as you go.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/next.webp" alt="Follow-ups grouped by when they are due" loading="lazy"></div></div></div></div>
+        <div class="step" data-shot="4"><span class="n">05 / AFTER THE EVENT</span><h3 class="display">Export it. Plan the next one.</h3><p>Send everyone you met to Excel in one tap, and import your conference calendar so Met is ready for the next event.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/calendar.webp" alt="Event calendar for the month" loading="lazy"></div></div></div></div>
+      </div>
+      <div class="sticky" aria-hidden="true">
+        <div class="phone"><div class="screen" id="storyScreen">
+          <img src="assets/scan.webp" alt="" class="show"><img src="assets/sheet.webp" alt="" loading="lazy"><img src="assets/debrief.webp" alt="" loading="lazy"><img src="assets/next.webp" alt="" loading="lazy"><img src="assets/calendar.webp" alt="" loading="lazy">
+        </div></div>
+      </div>
+    </div>
+
+    <div class="nums reveal" id="nums">
+      <div class="num"><b data-to="1">0</b><span>tap to capture a contact</span></div>
+      <div class="num"><b data-to="2">0</b><span>taps to set a next step</span></div>
+      <div class="num"><b data-to="0">0</b><span>accounts or sign-ups</span></div>
+      <div class="num"><b data-to="0">0</b><span>trackers or ads</span></div>
+    </div>
   </div>
 </section>
 
 <!-- ============ TRY IT ============ -->
 <section class="pad try" id="try">
   <div class="wrap">
-    <p class="kicker">Try it right here</p>
-    <h2 class="display h2">Point. Hold. <span class="lime">Done.</span></h2>
-    <p class="sub">This is what Met does in your camera. Tap <b>Scan this card</b> and watch it read every line and fill in the contact for you to check.</p>
+    <p class="kicker">Try the capture</p>
+    <h2 class="display h2">Capturing is the <span class="lime">easy part.</span></h2>
+    <p class="sub">Point at a card and Met fills in the contact for you to check, then asks what the next step is. Try it on this card.</p>
     <div class="try-grid">
       <div class="viewfinder" id="vf">
         <img src="assets/card.webp" alt="A sample business card for Aarav Mehta, VP Merchant Partnerships at Saffron Rails, on a desk" width="1200" height="900">
@@ -380,38 +409,9 @@ footer a:hover{color:var(--text)}
     <div class="try-actions">
       <button class="btn btn-lime" id="scanBtn" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
-        Scan this card
+        Try it on this card
       </button>
       <small>A browser demo of the real flow. In the app this happens live in your camera, on the phone, with no internet.</small>
-    </div>
-  </div>
-</section>
-
-<!-- ============ HOW IT WORKS (sticky scroll story) ============ -->
-<section class="pad" id="how">
-  <div class="wrap">
-    <p class="kicker">How it works</p>
-    <h2 class="display h2 reveal">From handshake to <span class="lime">follow-up</span> in under a minute.</h2>
-    <div class="story-grid">
-      <div class="steps">
-        <div class="step" data-shot="0"><span class="n">01 / SCAN</span><h3 class="display">Point at the card.</h3><p>Met's camera reads the card live and captures it the moment you hold steady. No jumping to another camera app, and no internet needed.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/scan.webp" alt="Met scanning a business card" loading="lazy"></div></div></div></div>
-        <div class="step" data-shot="1"><span class="n">02 / CHECK</span><h3 class="display">Every detail, filled in.</h3><p>Name, title, company, email and phone are filled in and marked "from the card", so you can confirm or fix any of them with one tap.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/check.webp" alt="Check the card screen with fields filled in" loading="lazy"></div></div></div></div>
-        <div class="step" data-shot="2"><span class="n">03 / NEXT STEP</span><h3 class="display">Two taps. Back to the room.</h3><p>Tag what it was about, pick a next step like "Send deck", choose when, and add a note or dictate one.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/sheet.webp" alt="Saved sheet with topic, next step and due date chips" loading="lazy"></div></div></div></div>
-        <div class="step" data-shot="3"><span class="n">04 / FOLLOW UP</span><h3 class="display">Nothing slips.</h3><p>Every follow-up, sorted into overdue, this week and later. An evening debrief makes sure everyone you met has a next step.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/next.webp" alt="Follow-ups grouped by when they are due" loading="lazy"></div></div></div></div>
-        <div class="step" data-shot="4"><span class="n">05 / YOUR CALENDAR</span><h3 class="display">Import events. Export Excel.</h3><p>Bring in your conference calendar from Excel or CSV. After every event, export everyone you met to Excel with one tap.</p><div class="inline"><div class="phone"><div class="screen"><img src="assets/calendar.webp" alt="Event calendar for the month" loading="lazy"></div></div></div></div>
-      </div>
-      <div class="sticky" aria-hidden="true">
-        <div class="phone"><div class="screen" id="storyScreen">
-          <img src="assets/scan.webp" alt="" class="show"><img src="assets/check.webp" alt="" loading="lazy"><img src="assets/sheet.webp" alt="" loading="lazy"><img src="assets/next.webp" alt="" loading="lazy"><img src="assets/calendar.webp" alt="" loading="lazy">
-        </div></div>
-      </div>
-    </div>
-
-    <div class="nums reveal" id="nums">
-      <div class="num"><b data-to="1">0</b><span>tap to scan a card</span></div>
-      <div class="num"><b data-to="2">0</b><span>taps to set a next step</span></div>
-      <div class="num"><b data-to="0">0</b><span>accounts or sign-ups</span></div>
-      <div class="num"><b data-to="0">0</b><span>trackers or ads</span></div>
     </div>
   </div>
 </section>
@@ -424,8 +424,8 @@ footer a:hover{color:var(--text)}
     <div class="cards">
       <div class="card tall reveal">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 2v4M16 2v4"/></svg></div>
-        <h3>Your event, live</h3><p>See who you've met at today's event, how many still need a follow-up, and scan the next card in one tap.</p>
-        <div class="shot"><img src="assets/today.webp" alt="Today screen showing a live event and people met" loading="lazy"></div>
+        <h3>Know who's still waiting</h3><p>Today shows everyone you've met at the event and exactly how many still need a next step, with tonight's debrief one tap away.</p>
+        <div class="shot"><img src="assets/today-debrief.webp" alt="Today screen: six people met, two without a next step, and a debrief card" loading="lazy"></div>
       </div>
       <div class="card reveal">
         <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
@@ -500,6 +500,7 @@ footer a:hover{color:var(--text)}
     <p class="kicker center">Questions</p>
     <h2 class="display h2 center reveal">Good to <span class="lime">know.</span></h2>
     <div class="faq">
+      <details><summary>Is Met a business card scanner?</summary><p>Scanning is just how people get in, and you can type them in too. Met is built for what happens after: a next step for everyone you meet, an evening debrief, and follow-ups that don't slip.</p></details>
       <details><summary>Is Met really free?</summary><p>Yes. No subscription, no in-app purchases, no ads.</p></details>
       <details><summary>Why does Android warn me when I install it?</summary><p>Android shows that warning for any app installed from outside the Play Store. Met is downloaded straight from its official GitHub release, and every release lists SHA-256 checksums so you can check the file.</p></details>
       <details><summary>Where is my data stored?</summary><p>Only on your phone. Met has no account and no server. Export to Excel, CSV or a full backup whenever you like; you can restore a backup on a new phone.</p></details>
@@ -515,7 +516,7 @@ footer a:hover{color:var(--text)}
   <div class="glow"></div>
   <div class="wrap">
     <h2 class="display reveal">Let's <span class="lime">meet.</span></h2>
-    <p class="sub center reveal" style="margin-inline:auto">Bring Met to your next conference. Free for Android.</p>
+    <p class="sub center reveal" style="margin-inline:auto">Take Met to your next conference. Come home with follow-ups, not a stack of cards.</p>
     <div class="cta-row reveal">
       <a class="btn btn-lime dl" href="https://github.com/rishusugandhi/met-app/releases/latest/download/Met.apk">Download for Android</a>
       <a class="btn btn-ghost" href="https://github.com/rishusugandhi/met-app">View on GitHub</a>
@@ -630,7 +631,7 @@ footer a:hover{color:var(--text)}
       await type(f.querySelector('.v'), v); f.classList.add('on'); await sleep(120);
     }
     status.textContent = 'Saved to Global Fintech Fest ✓';
-    btn.lastChild.textContent = ' Scan it again'; running = false; btn.disabled = false; done = true;
+    btn.lastChild.textContent = ' Try it again'; running = false; btn.disabled = false; done = true;
   }
   btn.addEventListener('click', scan);
   // start on its own the first time it scrolls into view
